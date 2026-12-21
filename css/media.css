@@ -1,0 +1,366 @@
+
+@media (max-width: 1100px) {
+    .contanier {
+        width: 90%;
+    }
+
+    .hero-text h2 {
+        font-size: 58px;
+    }
+
+    .hero-text p {
+        font-size: 20px;
+    }
+
+    .content .left-art {
+        width: 62%;
+    }
+
+    .content .right-art {
+        width: 35%;
+    }
+
+    .new,
+    .hot,
+    .viral {
+        padding: 25px;
+    }
+
+    .top {
+        padding: 30px;
+    }
+
+    .bootm {
+        padding: 25px;
+    }
+
+    .new .data .history span,
+    .hot .data .history span,
+    .viral .data .history span {
+        margin-inline: 5px;
+        font-size: 12px;
+    }
+
+    .author-card {
+        padding: 30px 20px;
+    }
+
+    .join h3 {
+        font-size: 32px;
+    }
+
+    .rebels {
+        padding: 30px;
+    }
+}
+
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    .contanier {
+        width: 90%;
+    }
+
+    /* Navbar */
+    .main-navbar {
+        justify-content: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .a {
+        width: 100%;
+    }
+
+    .navbar ul {
+        gap: 8px 12px;
+    }
+
+    .navbar ul li {
+        font-size: 11px;
+    }
+
+    .main-navbar button {
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+
+    /* Hero */
+    .hero {
+        padding-block: 210px 45px;
+        min-height: auto;
+    }
+
+    .hero-text span {
+        font-size: 11px;
+    }
+
+    .hero-text h2 {
+        font-size: 42px;
+        text-shadow: 2px 2px black;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .bttun {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .start-btn button,
+    .watch-btn button {
+        font-size: 15px;
+        padding: 13px 16px;
+    }
+
+    .hero-image {
+        width: 95%;
+    }
+
+    .hero-image span {
+        font-size: 12px;
+        right: -8px;
+    }
+
+    .box1,
+    .box2 {
+        width: 55px;
+        height: 55px;
+    }
+
+    /* Articles */
+    .artical {
+        padding-block: 40px;
+    }
+
+    .left-art .title-art {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .left-art .title-art h3 {
+        font-size: 30px;
+    }
+
+    .left-art .title-art span {
+        font-size: 12px;
+    }
+
+    .new,
+    .hot,
+    .viral {
+        flex-direction: column;
+        gap: 20px;
+        padding: 18px;
+        border-width: 3px;
+    }
+
+    .new .image,
+    .hot .image,
+    .viral .image,
+    .new .data,
+    .hot .data,
+    .viral .data {
+        width: 100%;
+    }
+
+    .new .image img,
+    .hot .image img,
+    .viral .image img {
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .new .data h4,
+    .hot .data h4,
+    .viral .data h4 {
+        font-size: 21px;
+    }
+
+    .new .data p,
+    .hot .data p,
+    .viral .data p {
+        font-size: 15px;
+    }
+
+    .new .data .history,
+    .hot .data .history,
+    .viral .data .history {
+        gap: 8px 12px;
+    }
+
+    .new .data .history span,
+    .hot .data .history span,
+    .viral .data .history span {
+        font-size: 11px;
+    }
+
+    .content .butt button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .top,
+    .bootm {
+        padding: 20px;
+        border-width: 3px;
+    }
+
+    .right-art .top-bootm h4 {
+        font-size: 24px;
+    }
+
+    .right-art .top-bootm .A01 span,
+    .right-art .top-bootm .A02 span,
+    .right-art .top-bootm .A03 span {
+        font-size: 28px;
+    }
+
+    .right-art .top-bootm .A01 h5,
+    .right-art .top-bootm .A02 h5,
+    .right-art .top-bootm .A03 h5 {
+        font-size: 16px;
+    }
+
+    .spansss span {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    /* Authors */
+    .authors {
+        padding-block: 45px;
+    }
+
+    .authors-head {
+        margin-bottom: 40px;
+    }
+
+    .authors-head h3 {
+        font-size: 30px;
+    }
+
+    .authors-head p {
+        font-size: 16px;
+    }
+
+    .authors-cards {
+        flex-direction: column;
+    }
+
+    .author-card {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .author-card h4 {
+        font-size: 26px;
+    }
+
+    .author-card h5 {
+        font-size: 15px;
+    }
+
+    .author-card p {
+        font-size: 15px;
+    }
+
+    /* Community */
+    .community {
+        padding-block: 45px;
+    }
+
+    .join h3 {
+        font-size: 28px;
+    }
+
+    .join-text {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .perk {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .perk p {
+        font-size: 15px;
+    }
+
+    .ico {
+        width: 40px;
+        height: 40px;
+    }
+
+    .join-btn button {
+        font-size: 16px;
+        padding: 16px 20px;
+    }
+
+    .rebels {
+        padding: 20px;
+        border-width: 3px;
+    }
+
+    .rebels h3 {
+        font-size: 23px;
+    }
+
+    .say {
+        padding: 16px;
+    }
+
+    .say p {
+        font-size: 15px;
+    }
+
+    /* Footer */
+    .footer {
+        padding-top: 50px;
+    }
+
+    .footer-master {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .f-brand,
+    .f-cat,
+    .f-news {
+        width: 100%;
+    }
+
+    .f-logo h4 {
+        font-size: 24px;
+    }
+
+    .f-brand p,
+    .f-news p {
+        font-size: 15px;
+    }
+
+    .f-cat h4,
+    .f-news h4 {
+        font-size: 21px;
+    }
+
+    .f-bottom p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .f-links a {
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+
